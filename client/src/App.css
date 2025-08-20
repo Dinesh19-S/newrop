@@ -1,0 +1,11 @@
+/* Example: Add responsive utility classes if using custom CSS */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+@media (max-width: 768px) {
+  .container {
+    padding: 0.5rem;
+  }
+}
